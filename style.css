@@ -1,0 +1,69 @@
+  /* ejercicio 10 lista */
+  /* body {
+      font-family: system-ui, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+  }
+
+  .card {
+      width: 360px;
+      border: 1px solid #e5e7eb;
+      border-radius: 10px;
+      padding: 16px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  }
+
+  .row {
+      display: flex;
+      gap: 8px;
+  }
+
+  input {
+      flex: 1;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+  }
+
+  button {
+      padding: 8px 12px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      background: #2563eb;
+      color: #fff;
+  }
+
+  ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 12px;
+  }
+
+  li {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: #f8fafc;
+      padding: 8px 10px;
+      margin-bottom: 8px;
+      border-radius: 8px;
+  }
+
+  .btn-eliminar {
+      background: transparent;
+      border: 1px solid #e11d48;
+      color: #e11d48;
+      padding: 6px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+  }
+
+  .msg {
+      color: #b91c1c;
+      font-size: 0.9rem;
+      height: 1.2rem;
+      margin-top: 8px;
+  } */
